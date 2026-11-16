@@ -161,7 +161,7 @@ A few to get you started:
 
 ## ✨ What to try
 
-- **Sign up** — set your **gender** and who you're **interested in**, then choose your cuddle style: **🫂 Big Spoon**, **🥰 Little Spoon**, **🍴 Fork** (Fork = open to adult relations), or **🥄 Spork** (Spork = open to a threesome). You can pick more than one — an on-screen **key explains what each one means**.
+- **Sign up** — set your **gender** and who you're **interested in**, then choose your cuddle style: **🫂 Big Spoon**, **🥰 Little Spoon**, or **🍴 Fork** (Fork = open to adult relations). You can pick more than one — an on-screen **key explains what each one means**.
 - **Fix your details** — in **Profile** you can edit your **birthdate** 🎂 (if your age looks wrong) and add **unlimited songs** 🎵 (Spotify / Apple Music / YouTube), which play in an in-app player.
 - **Set who you want to see** — change **Show me**, **Your gender**, or
   **Interested in** on your Profile. Discover refreshes when you return and
